@@ -1,0 +1,45 @@
+/* estilos.css */
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4fff4;
+  color: #2e3d2f;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #a9dfbf;
+  text-align: center;
+  padding: 2em;
+}
+
+header h1 {
+  margin: 0;
+}
+
+section {
+  padding: 2em;
+  margin: 1.5em;
+  background-color: #ffffff;
+  border-left: 6px solid #58d68d;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+section h3 {
+  color: #145a32;
+}
+
+ul {
+  list-style-type: square;
+  padding-left: 2em;
+}
+
+footer {
+  text-align: center;
+  background-color: #a9dfbf;
+  padding: 1em;
+  font-size: 0.9em;
+}
+
